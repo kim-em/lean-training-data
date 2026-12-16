@@ -1,5 +1,10 @@
 # Data extraction from Lean libraries
 
+> **Status: unmaintained.** This repository is no longer maintained. It was
+> last known to work on **Lean v4.16.0 / Mathlib v4.16.0** (see
+> `lean-toolchain` and `lake-manifest.json`) and does not track new Lean
+> releases. Forks that bring it up to date are welcome.
+
 This repository provides some tools for extracting data from Lean libraries (particularly Mathlib).
 Most of the focus is data which may be useful for training ML models.
 If you're looking for Lean training data and these tools don't give you what you want, please ask!
